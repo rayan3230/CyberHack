@@ -1,0 +1,108 @@
+.room-card {
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.room-card:not(.locked):hover {
+  border-color: var(--accent-primary);
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0, 255, 65, 0.1);
+}
+
+.room-card.locked {
+  opacity: 0.6;
+  filter: grayscale(0.8);
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+.room-card.completed {
+  border-color: var(--accent-primary);
+  box-shadow: 0 0 15px rgba(0, 255, 65, 0.1);
+}
+
+.completed-stamp {
+  font-size: 10px;
+  font-weight: 900;
+  color: var(--accent-primary);
+  border: 1px solid var(--accent-primary);
+  padding: 1px 6px;
+  border-radius: 3px;
+  background: rgba(0, 255, 65, 0.05);
+}
+
+.room-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.difficulty-badge {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  font-weight: 700;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+.difficulty-easy { background: rgba(0, 255, 65, 0.1); color: #00ff41; }
+.difficulty-medium { background: rgba(255, 204, 0, 0.1); color: #ffcc00; }
+.difficulty-hard { background: rgba(255, 62, 62, 0.1); color: #ff3e3e; }
+.difficulty-expert { background: rgba(170, 0, 255, 0.1); color: #aa00ff; }
+
+.room-icon-main {
+  color: var(--accent-primary);
+  margin-bottom: 1rem;
+}
+
+.room-title {
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+  color: var(--text-primary);
+}
+
+.room-description {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.room-card-footer {
+  margin-top: auto;
+}
+
+.btn-enter {
+  display: block;
+  width: 100%;
+  text-align: center;
+  padding: 10px;
+  background-color: var(--accent-primary);
+  color: #000;
+  font-weight: 700;
+  border-radius: 6px;
+  transition: background 0.3s ease;
+}
+
+.btn-enter:hover {
+  background-color: var(--text-primary);
+}
+
+.btn-locked {
+  width: 100%;
+  padding: 10px;
+  background-color: var(--bg-tertiary);
+  color: var(--text-dim);
+  border-radius: 6px;
+}
+
+.unlocked-icon {
+  color: var(--accent-primary);
+}

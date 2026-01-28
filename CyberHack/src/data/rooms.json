@@ -1,0 +1,82 @@
+[
+  {
+    "id": "room-01",
+    "title": "Linux Bootcamp",
+    "difficulty": "Easy",
+    "icon": "linux",
+    "description": "Learn the essential Linux commands needed for every cybersecurity professional.",
+    "locked": false
+  },
+  {
+    "id": "room-02",
+    "title": "OSINT Hunter",
+    "difficulty": "Easy",
+    "icon": "osint",
+    "description": "Investigate fake profiles and find leaked information across simulated platforms.",
+    "locked": false
+  },
+  {
+    "id": "room-03",
+    "title": "Secure the Bank",
+    "difficulty": "Medium",
+    "icon": "security",
+    "description": "Infiltrate a banking portal by uncovering hidden internal memos and leaked credentials.",
+    "locked": false
+  },
+  {
+    "id": "room-04",
+    "title": "SQL Injection Lab",
+    "difficulty": "Medium",
+    "icon": "exploit",
+    "description": "Break into a simulated bank database using common SQL injection payloads.",
+    "locked": true
+  },
+  {
+    "id": "room-05",
+    "title": "Authentication Bypass",
+    "difficulty": "Medium",
+    "icon": "security",
+    "description": "Inspect cookies and modify headers to bypass weak login systems.",
+    "locked": true
+  },
+  {
+    "id": "room-06",
+    "title": "File Forensics",
+    "difficulty": "Medium-Hard",
+    "icon": "linux",
+    "description": "Analyze stolen files, decode base64, and recover hidden messages.",
+    "locked": true
+  },
+  {
+    "id": "room-07",
+    "title": "XSS Playground",
+    "difficulty": "Hard",
+    "icon": "terminal",
+    "description": "Inject scripts to steal cookies and trigger alerts in a vulnerable comment system.",
+    "locked": true
+  },
+  {
+    "id": "room-08",
+    "title": "API Abuse",
+    "difficulty": "Hard",
+    "icon": "terminal",
+    "description": "Enumerate endpoints and abuse rate limits to access unauthorized data.",
+    "locked": true
+  },
+  {
+    "id": "room-09",
+    "title": "Social Engineering",
+    "difficulty": "Hard",
+    "icon": "security",
+    "description": "Analyze emails and detect phishing scenarios to protect the human firewall.",
+    "locked": true
+  },
+  {
+    "id": "room-10",
+    "title": "Apex API Breach",
+    "difficulty": "Expert",
+    "icon": "exploit",
+    "description": "A 'super hard' realistic simulation. Manipulate internal API consoles, headers, and local storage to exfiltrate corporate data.",
+    "locked": false
+  }
+]

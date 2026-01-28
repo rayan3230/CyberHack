@@ -1,0 +1,145 @@
+.terminal-container {
+  width: 100%;
+  max-width: 800px;
+  height: 450px;
+  background-color: var(--terminal-bg);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+  border: 1px solid var(--border-color);
+  font-family: var(--font-mono);
+  cursor: text;
+  display: flex;
+  flex-direction: column;
+  resize: both;
+  min-width: 350px;
+  min-height: 250px;
+  position: relative;
+}
+
+/* Custom Resize Handle styling */
+.terminal-container::-webkit-resizer {
+  background-color: var(--accent-primary);
+  border-radius: 4px;
+}
+
+.terminal-header {
+  background-color: #1a1a1a;
+  padding: 8px 12px;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid var(--border-color);
+  flex-shrink: 0;
+}
+
+.terminal-controls {
+  display: flex;
+  gap: 8px;
+  margin-right: 15px;
+}
+
+.control {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: transparent;
+}
+
+.control:hover {
+  color: rgba(0, 0, 0, 0.5);
+}
+
+.close { background-color: #ff5f56; }
+.minimize { background-color: #ffbd2e; }
+.maximize { background-color: #27c93f; }
+
+.terminal-title {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+}
+
+.terminal-body {
+  padding: 15px;
+  flex-grow: 1;
+  overflow-y: auto;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.terminal-line {
+  margin-bottom: 4px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+}
+
+.terminal-line.input .prompt {
+  color: var(--accent-primary);
+  font-weight: bold;
+  white-space: nowrap;
+  margin-right: 8px;
+}
+
+.terminal-input-wrapper {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  position: relative;
+  min-width: 10px;
+}
+
+.terminal-input {
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  cursor: text;
+}
+
+.terminal-text-mirror {
+  color: var(--text-primary);
+  white-space: pre-wrap;
+  word-break: break-all;
+}
+
+.terminal-line.output .text {
+  color: var(--text-secondary);
+  white-space: pre-wrap;
+}
+
+.cursor {
+  display: inline-block;
+  width: 8px;
+  height: 1.25em;
+  background-color: var(--accent-primary);
+  vertical-align: middle;
+  margin-left: 2px;
+  flex-shrink: 0;
+}
+
+.cursor.pulse {
+  animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+.cursor.pulse {
+  animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
